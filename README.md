@@ -33,17 +33,13 @@
 
 ### Screenshots
 
-> _Add your screenshots to `assets/screenshots/` and uncomment the table below to display them here._
-
-<!--
-| Main Nesting Workspace (Dark CAD) | CAM / CNC Toolpath Preview |
+| Main Nesting Workspace (English) | CAM / CNC Toolpath & Pierce Preview |
 | :---: | :---: |
 | ![Main Workspace](assets/screenshots/main_workspace.png) | ![CAM Toolpath](assets/screenshots/cam_toolpath.png) |
 
-| Stock & Offcut Database Manager | Printable HTML / SVG Cutting Report |
+| Stock & Offcut Database Manager | Bilingual UI (简体中文) |
 | :---: | :---: |
-| ![Stock Manager](assets/screenshots/stock_manager.png) | ![HTML Report](assets/screenshots/html_report.png) |
--->
+| ![Stock Manager](assets/screenshots/stock_manager.png) | ![Chinese UI](assets/screenshots/main_workspace_zh.png) |
 
 ---
 
@@ -127,17 +123,13 @@ Operators **must** inspect and verify generated G-code, kerf compensation, lead-
 
 ### 界面截图
 
-> _将截图放入 `assets/screenshots/` 目录后，取消下方注释即可直接展示。_
-
-<!--
-| 主套料工作区（Dark CAD 主题） | CAM / CNC 切割刀路预览 |
+| 主套料工作区（简体中文） | CAM / CNC 切割刀路与穿孔预览 |
 | :---: | :---: |
-| ![主工作区](assets/screenshots/main_workspace.png) | ![刀路预览](assets/screenshots/cam_toolpath.png) |
+| ![主工作区](assets/screenshots/main_workspace_zh.png) | ![刀路预览](assets/screenshots/cam_toolpath.png) |
 
-| 原料与余料库存管理 | 可打印 HTML / SVG 套料报告 |
+| 原料与余料库存管理 | 双语界面（English） |
 | :---: | :---: |
-| ![库存管理](assets/screenshots/stock_manager.png) | ![HTML 报告](assets/screenshots/html_report.png) |
--->
+| ![库存管理](assets/screenshots/stock_manager.png) | ![英文界面](assets/screenshots/main_workspace.png) |
 
 ---
 
