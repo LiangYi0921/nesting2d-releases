@@ -86,9 +86,9 @@ Download the latest version from the [**Releases**](https://github.com/LiangYi09
   - **DSTV NC1**: Batch-import folders of `.nc1` plate files with holes, slots, and arc contours.
   - **DXF**: Batch DXF folder + `parts_list.txt`, or single multi-plate **Big DXF** with automatic bounding-box label matching and interactive confirmation dialog.
 - **True-Shape 2D Nesting Engine**
-  - Exact No-Fit Polygon (NFP) & Inner-Fit Polygon (IFP) via convex decomposition and Minkowski sum, with NFP/IFP caching.
+  - Convex decomposition and Minkowski sum, with NFP/IFP caching.
   - Arbitrary contours & inner cutouts, multi-angle rotation, **part-in-hole nesting**, and complementary pairing.
-  - Bottom-Left-Fill compactness scoring + Simulated Annealing / exact OR optimization across all CPU cores, plus optional **GPU compute acceleration** (Direct3D 11 on Windows, Metal on macOS).
+  - Plus optional **GPU compute acceleration** (Direct3D 11 on Windows, Metal on macOS).
 - **CAM / CNC Cutting Toolpath & Post-Processor**
   - Built-in **Laser / Plasma / Oxy-Fuel** cutting presets.
   - Lead-in / lead-out, Common-Line Cutting (CLC), Bridge Cutting, Chain-Linking, Thermal Distortion Sequencing, and Micro-Joints (Tabs).
@@ -178,7 +178,7 @@ Operators **must** inspect and verify generated G-code, kerf compensation, lead-
 - **二维真形自动套料引擎**
   - 基于凸分解与 Minkowski 和的精确 NFP/IFP 计算与缓存。
   - 支持任意异形轮廓与内孔、多角度旋转、**孔内套料**、异形件成对拼合。
-  - 结合 BLF 紧凑度评分、模拟退火与精确 OR 优化，充分利用多核 CPU，并支持 **GPU 硬件加速**（Windows: Direct3D 11，macOS: Metal）。
+  - 充分利用多核 CPU，并支持 **GPU 硬件加速**（Windows: Direct3D 11，macOS: Metal）。
 - **CAM / CNC 切割工艺与后处理**
   - 内置**激光 / 等离子 / 火焰**切割工艺预设。
   - 支持引入/引出线、共边切割（CLC）、桥接切割、废料连割、热变形分散排序、微连接留筋（Tabs）。
