@@ -29,7 +29,7 @@
 
 ## English
 
-> **Note:** This repository hosts official pre-built binary releases, documentation, and issue tracking for **Nest2D**. Source code is maintained privately.
+> **Note:** This repository hosts official pre-built binary releases, documentation, and issue tracking for **Nest2D**. 
 
 ### Screenshots
 
@@ -119,7 +119,7 @@ Operators **must** inspect and verify generated G-code, kerf compensation, lead-
 
 ## 简体中文
 
-> **说明：** 本仓库仅用于发布 **Nest2D** 的官方预编译安装包、使用说明与问题反馈（Issues）。项目源代码为私有维护。
+> **说明：** 本仓库仅用于发布 **Nest2D** 的官方预编译安装包、使用说明与问题反馈（Issues）。
 
 ### 界面截图
 
