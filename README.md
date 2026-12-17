@@ -75,6 +75,8 @@ Download the latest version from the [**Releases**](https://github.com/LiangYi09
   2. Extract and run `./Nest2D`.
 
 > **Try it in 1 click:** Launch Nest2D and click **Sample Demo** (or press `F5`) to load the bundled steel workshop plates and run true-shape 2D nesting immediately.
+>
+> **Large Sample Dataset:** Download [**BIG_SAMPLES.zip**](https://github.com/LiangYi0921/nesting2d-releases/raw/main/BIG_SAMPLES.zip) (~2.8 MB, 6,696 files) for real-world stress testing — includes `dxf_parts/`, `nc1_plates/`, and `all_plates.dxf`.
 
 ---
 
@@ -165,6 +167,8 @@ Operators **must** inspect and verify generated G-code, kerf compensation, lead-
   2. 解压后执行 `./Nest2D`。
 
 > **一键快速体验：** 启动软件后点击工具栏 **示例体验**（或按 `F5`），即可自动加载内置钢结构异形板件并运行真形套料。
+>
+> **大型测试样例包：** 下载 [**BIG_SAMPLES.zip**](https://github.com/LiangYi0921/nesting2d-releases/raw/main/BIG_SAMPLES.zip)（约 2.8 MB，共 6,696 个文件），包含 `dxf_parts/`、`nc1_plates/` 与 `all_plates.dxf`，可用于真实工程压力测试。
 
 ---
 
