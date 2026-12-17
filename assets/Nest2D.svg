@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172C48"/>
+      <stop offset="100%" stop-color="#0B1524"/>
+    </linearGradient>
+    <linearGradient id="plateGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#213754"/>
+      <stop offset="100%" stop-color="#16263B"/>
+    </linearGradient>
+    <linearGradient id="bluePart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DB2FF"/>
+      <stop offset="100%" stop-color="#2378C8"/>
+    </linearGradient>
+    <linearGradient id="orangePart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFA94D"/>
+      <stop offset="100%" stop-color="#E06D1B"/>
+    </linearGradient>
+    <linearGradient id="tealPart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#48E5A8"/>
+      <stop offset="100%" stop-color="#1D9E6C"/>
+    </linearGradient>
+    <linearGradient id="violetPart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#6D4AFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Win11 App Tile Squircle -->
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="url(#bgGrad)" stroke="#35689C" stroke-width="5"/>
+
+  <!-- Steel Sheet Frame -->
+  <rect x="30" y="38" width="196" height="180" rx="14" fill="url(#plateGrad)" stroke="#8CC2F5" stroke-width="4"/>
+
+  <!-- L-Bracket Part with Punched Hole -->
+  <path d="M44,52 H124 V98 H86 V204 H44 Z" fill="url(#bluePart)" stroke="#D4EEFF" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="65" cy="75" r="10.5" fill="#182A42" stroke="#BCE3FF" stroke-width="2.8"/>
+
+  <!-- Top Stiffener Block -->
+  <rect x="135" y="52" width="40" height="46" rx="3" fill="url(#violetPart)" stroke="#E9E0FF" stroke-width="2.8"/>
+
+  <!-- Paired Gusset Triangles -->
+  <polygon points="98,204 171,204 98,115" fill="url(#orangePart)" stroke="#FFE6C7" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="105,109 175,109 175,197" fill="url(#tealPart)" stroke="#C9FFEA" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Usable Remnant / Offcut Zone -->
+  <rect x="187" y="52" width="25" height="152" rx="4" fill="#2EE58D" fill-opacity="0.22"
+        stroke="#58F2A8" stroke-width="2.8" stroke-dasharray="9 6"/>
+
+  <!-- Laser / Plasma Torch Cut Spark -->
+  <circle cx="175" cy="109" r="5.5" fill="#FFF7B2"/>
+  <line x1="164" y1="109" x2="186" y2="109" stroke="#FFF7B2" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="175" y1="98" x2="175" y2="120" stroke="#FFF7B2" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
